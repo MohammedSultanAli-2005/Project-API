@@ -1,0 +1,2382 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "Project",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Institution": {
+      "get": {
+        "tags": [
+          "Institution"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TrainingInstitution"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TrainingInstitution"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TrainingInstitution"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Institution"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Institution/{id}": {
+      "get": {
+        "tags": [
+          "Institution"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Institution"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Name": {
+                    "type": "string"
+                  },
+                  "Email": {
+                    "type": "string"
+                  },
+                  "PhoneNumber": {
+                    "type": "string"
+                  },
+                  "Address": {
+                    "type": "string"
+                  },
+                  "ContactPersonName": {
+                    "type": "string"
+                  }
+                }
+              },
+              "encoding": {
+                "Name": {
+                  "style": "form"
+                },
+                "Email": {
+                  "style": "form"
+                },
+                "PhoneNumber": {
+                  "style": "form"
+                },
+                "Address": {
+                  "style": "form"
+                },
+                "ContactPersonName": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Institution/create": {
+      "post": {
+        "tags": [
+          "Institution"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Name": {
+                    "type": "string"
+                  },
+                  "Email": {
+                    "type": "string"
+                  },
+                  "PhoneNumber": {
+                    "type": "string"
+                  },
+                  "Address": {
+                    "type": "string"
+                  },
+                  "InstitutionType": {
+                    "$ref": "#/components/schemas/InstitutionType"
+                  },
+                  "Password": {
+                    "type": "string"
+                  },
+                  "ContactPersonName": {
+                    "type": "string"
+                  }
+                }
+              },
+              "encoding": {
+                "Name": {
+                  "style": "form"
+                },
+                "Email": {
+                  "style": "form"
+                },
+                "PhoneNumber": {
+                  "style": "form"
+                },
+                "Address": {
+                  "style": "form"
+                },
+                "InstitutionType": {
+                  "style": "form"
+                },
+                "Password": {
+                  "style": "form"
+                },
+                "ContactPersonName": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Student/all": {
+      "get": {
+        "tags": [
+          "Student"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Student"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Student"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Student"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Student/{id}": {
+      "get": {
+        "tags": [
+          "Student"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Student"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateStudentDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateStudentDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateStudentDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Student/create": {
+      "post": {
+        "tags": [
+          "Student"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Name": {
+                    "type": "string"
+                  },
+                  "StudentNumber": {
+                    "type": "string"
+                  },
+                  "Level": {
+                    "type": "string"
+                  },
+                  "PhoneNumber": {
+                    "type": "string"
+                  },
+                  "GPA": {
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "DepartmentID": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "UniversityID": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "SpecialtyID": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "Email": {
+                    "type": "string"
+                  },
+                  "Password": {
+                    "type": "string"
+                  }
+                }
+              },
+              "encoding": {
+                "Name": {
+                  "style": "form"
+                },
+                "StudentNumber": {
+                  "style": "form"
+                },
+                "Level": {
+                  "style": "form"
+                },
+                "PhoneNumber": {
+                  "style": "form"
+                },
+                "GPA": {
+                  "style": "form"
+                },
+                "DepartmentID": {
+                  "style": "form"
+                },
+                "UniversityID": {
+                  "style": "form"
+                },
+                "SpecialtyID": {
+                  "style": "form"
+                },
+                "Email": {
+                  "style": "form"
+                },
+                "Password": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Student/id": {
+      "delete": {
+        "tags": [
+          "Student"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/University/all": {
+      "get": {
+        "tags": [
+          "University"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/University"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/University"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/University"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/University/{id}": {
+      "get": {
+        "tags": [
+          "University"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "University"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Name": {
+                    "type": "string"
+                  },
+                  "Email": {
+                    "type": "string"
+                  },
+                  "PhoneNumber": {
+                    "type": "string"
+                  },
+                  "Address": {
+                    "type": "string"
+                  }
+                }
+              },
+              "encoding": {
+                "Name": {
+                  "style": "form"
+                },
+                "Email": {
+                  "style": "form"
+                },
+                "PhoneNumber": {
+                  "style": "form"
+                },
+                "Address": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "University"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/University/create": {
+      "post": {
+        "tags": [
+          "University"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Name": {
+                    "type": "string"
+                  },
+                  "Email": {
+                    "type": "string"
+                  },
+                  "PhoneNumber": {
+                    "type": "string"
+                  },
+                  "Address": {
+                    "type": "string"
+                  },
+                  "Password": {
+                    "type": "string"
+                  }
+                }
+              },
+              "encoding": {
+                "Name": {
+                  "style": "form"
+                },
+                "Email": {
+                  "style": "form"
+                },
+                "PhoneNumber": {
+                  "style": "form"
+                },
+                "Address": {
+                  "style": "form"
+                },
+                "Password": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/University"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/University"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/University"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AccountType": {
+        "enum": [
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "ApplicationStatus": {
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "AspNetRoleScope": {
+        "type": "object",
+        "properties": {
+          "userRoleScopeID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "userID": {
+            "type": "string",
+            "nullable": true
+          },
+          "user": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "roleID": {
+            "type": "string",
+            "nullable": true
+          },
+          "role": {
+            "$ref": "#/components/schemas/IdentityRole"
+          },
+          "universityID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "university": {
+            "$ref": "#/components/schemas/University"
+          },
+          "departmentID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "department": {
+            "$ref": "#/components/schemas/Department"
+          },
+          "institutionID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "trainingInstitution": {
+            "$ref": "#/components/schemas/TrainingInstitution"
+          },
+          "studentID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "isActive": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "AspNetUser": {
+        "required": [
+          "fullName"
+        ],
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "userName": {
+            "type": "string",
+            "nullable": true
+          },
+          "normalizedUserName": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "normalizedEmail": {
+            "type": "string",
+            "nullable": true
+          },
+          "emailConfirmed": {
+            "type": "boolean"
+          },
+          "passwordHash": {
+            "type": "string",
+            "nullable": true
+          },
+          "securityStamp": {
+            "type": "string",
+            "nullable": true
+          },
+          "concurrencyStamp": {
+            "type": "string",
+            "nullable": true
+          },
+          "phoneNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "phoneNumberConfirmed": {
+            "type": "boolean"
+          },
+          "twoFactorEnabled": {
+            "type": "boolean"
+          },
+          "lockoutEnd": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "lockoutEnabled": {
+            "type": "boolean"
+          },
+          "accessFailedCount": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "fullName": {
+            "maxLength": 200,
+            "minLength": 2,
+            "type": "string"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "student": {
+            "$ref": "#/components/schemas/Student"
+          },
+          "roleScope": {
+            "$ref": "#/components/schemas/AspNetRoleScope"
+          },
+          "university": {
+            "$ref": "#/components/schemas/University"
+          },
+          "trainingInstitution": {
+            "$ref": "#/components/schemas/TrainingInstitution"
+          },
+          "accountType": {
+            "$ref": "#/components/schemas/AccountType"
+          }
+        },
+        "additionalProperties": false
+      },
+      "AttendanceRecord": {
+        "required": [
+          "attendanceDate",
+          "institutionSupervisorID",
+          "placementID"
+        ],
+        "type": "object",
+        "properties": {
+          "attendanceID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "placementID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingPlacement": {
+            "$ref": "#/components/schemas/TrainingPlacement"
+          },
+          "attendanceDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "checkInTime": {
+            "type": "string",
+            "format": "date-span",
+            "nullable": true
+          },
+          "checkOutTime": {
+            "type": "string",
+            "format": "date-span",
+            "nullable": true
+          },
+          "status": {
+            "$ref": "#/components/schemas/AttendanceStatus"
+          },
+          "institutionSupervisorID": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "institutionSupervisor": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "notes": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AttendanceStatus": {
+        "enum": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "Decision": {
+        "enum": [
+          0,
+          1,
+          2
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "Department": {
+        "required": [
+          "name",
+          "universityID"
+        ],
+        "type": "object",
+        "properties": {
+          "departmentID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
+            "maxLength": 200,
+            "minLength": 2,
+            "type": "string"
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "universityID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "university": {
+            "$ref": "#/components/schemas/University"
+          },
+          "specialties": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Specialty"
+            },
+            "nullable": true
+          },
+          "students": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Student"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EvaluationType": {
+        "enum": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "FieldVisit": {
+        "required": [
+          "placementID",
+          "universitySupervisorID",
+          "visitDate"
+        ],
+        "type": "object",
+        "properties": {
+          "visitID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "placementID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingPlacement": {
+            "$ref": "#/components/schemas/TrainingPlacement"
+          },
+          "universitySupervisorID": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "universitySupervisor": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "visitDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "type": {
+            "$ref": "#/components/schemas/VisitType"
+          },
+          "score": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "maxScore": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "notes": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          },
+          "attachmentPath": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "IdentityRole": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "normalizedName": {
+            "type": "string",
+            "nullable": true
+          },
+          "concurrencyStamp": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "InstitutionType": {
+        "enum": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "ItemType": {
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "Opportunity": {
+        "enum": [
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "OpportunityRequestInstitution": {
+        "required": [
+          "institutionID",
+          "requestID"
+        ],
+        "type": "object",
+        "properties": {
+          "requestInstitutionID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "status": {
+            "$ref": "#/components/schemas/OpportunityRequestInstitutionStatus"
+          },
+          "sentAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "respondedAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "notes": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          },
+          "requestID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "request": {
+            "$ref": "#/components/schemas/TrainingOpportunityRequest"
+          },
+          "institutionID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingInstitution": {
+            "$ref": "#/components/schemas/TrainingInstitution"
+          }
+        },
+        "additionalProperties": false
+      },
+      "OpportunityRequestInstitutionStatus": {
+        "enum": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "OpportunitySkill": {
+        "required": [
+          "opportunityID",
+          "skillID"
+        ],
+        "type": "object",
+        "properties": {
+          "opportunitySkillID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "opportunityID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingOpportunity": {
+            "$ref": "#/components/schemas/TrainingOpportunity"
+          },
+          "skillID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "skill": {
+            "$ref": "#/components/schemas/Skill"
+          },
+          "isRequired": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "OpportunitySpecialty": {
+        "required": [
+          "opportunityID",
+          "specialtyID"
+        ],
+        "type": "object",
+        "properties": {
+          "opportunitySpecialtyID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "opportunityID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingOpportunity": {
+            "$ref": "#/components/schemas/TrainingOpportunity"
+          },
+          "specialtyID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "specialty": {
+            "$ref": "#/components/schemas/Specialty"
+          }
+        },
+        "additionalProperties": false
+      },
+      "PlacementStatus": {
+        "enum": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "PortfolioItem": {
+        "required": [
+          "studentID",
+          "title"
+        ],
+        "type": "object",
+        "properties": {
+          "portfolioItemID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "studentID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "student": {
+            "$ref": "#/components/schemas/Student"
+          },
+          "title": {
+            "maxLength": 300,
+            "minLength": 2,
+            "type": "string"
+          },
+          "description": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          },
+          "filePath": {
+            "type": "string",
+            "nullable": true
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "nullable": true
+          },
+          "type": {
+            "$ref": "#/components/schemas/ItemType"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ReportType": {
+        "enum": [
+          0,
+          1
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "RequestSkill": {
+        "required": [
+          "requestID",
+          "skillID"
+        ],
+        "type": "object",
+        "properties": {
+          "requestSkillID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "requestID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "request": {
+            "$ref": "#/components/schemas/TrainingOpportunityRequest"
+          },
+          "skillID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "skill": {
+            "$ref": "#/components/schemas/Skill"
+          },
+          "isRequired": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RequestSpecialty": {
+        "required": [
+          "requestID",
+          "specialtyID"
+        ],
+        "type": "object",
+        "properties": {
+          "requestSpecialtyID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "requestID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "request": {
+            "$ref": "#/components/schemas/TrainingOpportunityRequest"
+          },
+          "specialtyID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "specialty": {
+            "$ref": "#/components/schemas/Specialty"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RequestStatus": {
+        "enum": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "Skill": {
+        "required": [
+          "name"
+        ],
+        "type": "object",
+        "properties": {
+          "skillID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
+            "maxLength": 200,
+            "minLength": 2,
+            "type": "string"
+          },
+          "category": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "studentSkills": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StudentSkill"
+            },
+            "nullable": true
+          },
+          "opportunitySkills": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OpportunitySkill"
+            },
+            "nullable": true
+          },
+          "requestSkills": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RequestSkill"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Specialty": {
+        "required": [
+          "name"
+        ],
+        "type": "object",
+        "properties": {
+          "specialtyID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
+            "maxLength": 200,
+            "minLength": 2,
+            "type": "string"
+          },
+          "description": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          },
+          "category": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "departmentID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "department": {
+            "$ref": "#/components/schemas/Department"
+          },
+          "students": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Student"
+            },
+            "nullable": true
+          },
+          "opportunitySpecialties": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OpportunitySpecialty"
+            },
+            "nullable": true
+          },
+          "requestSpecialties": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RequestSpecialty"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Student": {
+        "required": [
+          "departmentID",
+          "name",
+          "studentNumber",
+          "userID"
+        ],
+        "type": "object",
+        "properties": {
+          "studentID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string"
+          },
+          "studentNumber": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string"
+          },
+          "level": {
+            "maxLength": 20,
+            "type": "string",
+            "nullable": true
+          },
+          "phoneNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "gpa": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bio": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          },
+          "cvPath": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          },
+          "profileImagePath": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "$ref": "#/components/schemas/StudentStatus"
+          },
+          "departmentID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "department": {
+            "$ref": "#/components/schemas/Department"
+          },
+          "specialtyID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "specialty": {
+            "$ref": "#/components/schemas/Specialty"
+          },
+          "userID": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "user": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "universityID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "university": {
+            "$ref": "#/components/schemas/University"
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StudentSkill"
+            },
+            "nullable": true
+          },
+          "applications": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TrainingApplication"
+            },
+            "nullable": true
+          },
+          "portfolioItems": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PortfolioItem"
+            },
+            "nullable": true
+          },
+          "reports": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StudentReport"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "StudentEvaluation": {
+        "required": [
+          "evaluationDate",
+          "maxScore",
+          "placementID",
+          "score"
+        ],
+        "type": "object",
+        "properties": {
+          "evaluationID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "placementID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingPlacement": {
+            "$ref": "#/components/schemas/TrainingPlacement"
+          },
+          "universitySupervisorID": {
+            "type": "string",
+            "nullable": true
+          },
+          "universitySupervisor": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "institutionSupervisorID": {
+            "type": "string",
+            "nullable": true
+          },
+          "institutionSupervisor": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "type": {
+            "$ref": "#/components/schemas/EvaluationType"
+          },
+          "evaluationDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "score": {
+            "type": "number",
+            "format": "double"
+          },
+          "maxScore": {
+            "type": "number",
+            "format": "double"
+          },
+          "notes": {
+            "maxLength": 2000,
+            "type": "string",
+            "nullable": true
+          },
+          "evaluationPdfPath": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "$ref": "#/components/schemas/StudentEvaluationStatus"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "StudentEvaluationStatus": {
+        "enum": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "StudentReport": {
+        "required": [
+          "placementID",
+          "studentID",
+          "title"
+        ],
+        "type": "object",
+        "properties": {
+          "reportID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "placementID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "placement": {
+            "$ref": "#/components/schemas/TrainingPlacement"
+          },
+          "studentID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "student": {
+            "$ref": "#/components/schemas/Student"
+          },
+          "type": {
+            "$ref": "#/components/schemas/ReportType"
+          },
+          "title": {
+            "maxLength": 300,
+            "minLength": 3,
+            "type": "string"
+          },
+          "content": {
+            "maxLength": 5000,
+            "type": "string",
+            "nullable": true
+          },
+          "filePath": {
+            "type": "string",
+            "nullable": true
+          },
+          "submittedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "status": {
+            "$ref": "#/components/schemas/StudentReportStatus"
+          },
+          "universitySupervisorID": {
+            "type": "string",
+            "nullable": true
+          },
+          "universitySupervisor": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "reviewNotes": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "StudentReportStatus": {
+        "enum": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "StudentSkill": {
+        "required": [
+          "skillID",
+          "studentID"
+        ],
+        "type": "object",
+        "properties": {
+          "studentSkillID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "level": {
+            "$ref": "#/components/schemas/StudentSkillLevel"
+          },
+          "studentID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "student": {
+            "$ref": "#/components/schemas/Student"
+          },
+          "skillID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "skill": {
+            "$ref": "#/components/schemas/Skill"
+          }
+        },
+        "additionalProperties": false
+      },
+      "StudentSkillLevel": {
+        "enum": [
+          0,
+          1,
+          2
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "StudentStatus": {
+        "enum": [
+          0,
+          1,
+          2
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "TrainingApplication": {
+        "required": [
+          "opportunityID",
+          "studentID"
+        ],
+        "type": "object",
+        "properties": {
+          "applicationID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "opportunityID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingOpportunity": {
+            "$ref": "#/components/schemas/TrainingOpportunity"
+          },
+          "studentID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "student": {
+            "$ref": "#/components/schemas/Student"
+          },
+          "appliedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "studentNotes": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "$ref": "#/components/schemas/ApplicationStatus"
+          },
+          "departmentDecision": {
+            "$ref": "#/components/schemas/Decision"
+          },
+          "departmentHeadID": {
+            "type": "string",
+            "nullable": true
+          },
+          "departmentHead": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "departmentReviewedAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "departmentReviewNotes": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          },
+          "universityAdminDecision": {
+            "$ref": "#/components/schemas/Decision"
+          },
+          "universityAdminID": {
+            "type": "string",
+            "nullable": true
+          },
+          "universityAdmin": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "universityAdminReviewedAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "universityAdminNotes": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          },
+          "institutionDecision": {
+            "$ref": "#/components/schemas/Decision"
+          },
+          "institutionOfficerID": {
+            "type": "string",
+            "nullable": true
+          },
+          "institutionOfficer": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "institutionReviewedAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "institutionNotes": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "TrainingInstitution": {
+        "required": [
+          "name",
+          "userID"
+        ],
+        "type": "object",
+        "properties": {
+          "instituationID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
+            "maxLength": 200,
+            "minLength": 2,
+            "type": "string"
+          },
+          "institutionType": {
+            "$ref": "#/components/schemas/InstitutionType"
+          },
+          "address": {
+            "maxLength": 300,
+            "type": "string",
+            "nullable": true
+          },
+          "phoneNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "maxLength": 150,
+            "type": "string",
+            "format": "email",
+            "nullable": true
+          },
+          "contactPersonName": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "trainingOpportunities": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TrainingOpportunity"
+            },
+            "nullable": true
+          },
+          "userID": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "user": {
+            "$ref": "#/components/schemas/AspNetUser"
+          }
+        },
+        "additionalProperties": false
+      },
+      "TrainingOpportunity": {
+        "required": [
+          "capacity",
+          "endDate",
+          "institutionID",
+          "institutionOfficerID",
+          "startDate",
+          "termID",
+          "title"
+        ],
+        "type": "object",
+        "properties": {
+          "opportunityID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "institutionID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingInstitution": {
+            "$ref": "#/components/schemas/TrainingInstitution"
+          },
+          "termID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingTerm": {
+            "$ref": "#/components/schemas/TrainingTerm"
+          },
+          "requestID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "request": {
+            "$ref": "#/components/schemas/TrainingOpportunityRequest"
+          },
+          "title": {
+            "maxLength": 200,
+            "minLength": 2,
+            "type": "string"
+          },
+          "description": {
+            "maxLength": 500,
+            "type": "string",
+            "nullable": true
+          },
+          "capacity": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "startDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "endDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "location": {
+            "maxLength": 300,
+            "type": "string",
+            "nullable": true
+          },
+          "institutionOfficerID": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "institutionOfficer": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "status": {
+            "$ref": "#/components/schemas/Opportunity"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "specialties": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RequestSpecialty"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "TrainingOpportunityRequest": {
+        "required": [
+          "requestedSeats",
+          "termID",
+          "title",
+          "universityID"
+        ],
+        "type": "object",
+        "properties": {
+          "requestID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": {
+            "maxLength": 300,
+            "minLength": 3,
+            "type": "string"
+          },
+          "description": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          },
+          "requestedSeats": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "preferredStartDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "preferredEndDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "applicationDeadline": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "status": {
+            "$ref": "#/components/schemas/RequestStatus"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "notes": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          },
+          "departmentID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "department": {
+            "$ref": "#/components/schemas/Department"
+          },
+          "universityID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "university": {
+            "$ref": "#/components/schemas/University"
+          },
+          "termID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingTerm": {
+            "$ref": "#/components/schemas/TrainingTerm"
+          },
+          "universityAdminID": {
+            "type": "string",
+            "nullable": true
+          },
+          "universityAdmin": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "departmentHeadID": {
+            "type": "string",
+            "nullable": true
+          },
+          "departmentHead": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "opportunityRequests": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OpportunityRequestInstitution"
+            },
+            "nullable": true
+          },
+          "specialties": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RequestSpecialty"
+            },
+            "nullable": true
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RequestSkill"
+            },
+            "nullable": true
+          },
+          "opportunities": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TrainingOpportunity"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "TrainingPlacement": {
+        "required": [
+          "applicationID",
+          "endDate",
+          "institutionID",
+          "opportunityID",
+          "startDate",
+          "studentID",
+          "termID"
+        ],
+        "type": "object",
+        "properties": {
+          "placementID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "opportunityID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingOpportunity": {
+            "$ref": "#/components/schemas/TrainingOpportunity"
+          },
+          "applicationID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingApplication": {
+            "$ref": "#/components/schemas/TrainingApplication"
+          },
+          "studentID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "student": {
+            "$ref": "#/components/schemas/Student"
+          },
+          "institutionID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingInstitution": {
+            "$ref": "#/components/schemas/TrainingInstitution"
+          },
+          "termID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "trainingTerm": {
+            "$ref": "#/components/schemas/TrainingTerm"
+          },
+          "universitySupervisorID": {
+            "type": "string",
+            "nullable": true
+          },
+          "universitySupervisor": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "institutionSupervisorID": {
+            "type": "string",
+            "nullable": true
+          },
+          "institutionSupervisor": {
+            "$ref": "#/components/schemas/AspNetUser"
+          },
+          "startDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "endDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "status": {
+            "$ref": "#/components/schemas/PlacementStatus"
+          },
+          "notes": {
+            "maxLength": 1000,
+            "type": "string",
+            "nullable": true
+          },
+          "attendanceRecords": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AttendanceRecord"
+            },
+            "nullable": true
+          },
+          "fieldVisits": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FieldVisit"
+            },
+            "nullable": true
+          },
+          "studentEvaluations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StudentEvaluation"
+            },
+            "nullable": true
+          },
+          "studentReports": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StudentReport"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "TrainingTerm": {
+        "required": [
+          "endDate",
+          "name",
+          "startDate"
+        ],
+        "type": "object",
+        "properties": {
+          "termID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
+            "maxLength": 100,
+            "minLength": 3,
+            "type": "string"
+          },
+          "academicYear": {
+            "maxLength": 20,
+            "pattern": "^\\d{4}-\\d{4}$",
+            "type": "string",
+            "nullable": true
+          },
+          "startDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "endDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "opportunities": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TrainingOpportunity"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "University": {
+        "required": [
+          "name",
+          "userID"
+        ],
+        "type": "object",
+        "properties": {
+          "universityID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
+            "maxLength": 200,
+            "minLength": 2,
+            "type": "string"
+          },
+          "address": {
+            "maxLength": 300,
+            "type": "string",
+            "nullable": true
+          },
+          "phoneNumber": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "format": "email",
+            "nullable": true
+          },
+          "isActive": {
+            "type": "boolean"
+          },
+          "departments": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Department"
+            },
+            "nullable": true
+          },
+          "trainingOpportunityRequests": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TrainingOpportunityRequest"
+            },
+            "nullable": true
+          },
+          "students": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Student"
+            },
+            "nullable": true
+          },
+          "userID": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "user": {
+            "$ref": "#/components/schemas/AspNetUser"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UpdateStudentDTO": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "studentNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "level": {
+            "type": "string",
+            "nullable": true
+          },
+          "phoneNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "profileImagePath": {
+            "type": "string",
+            "nullable": true
+          },
+          "cvPath": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "VisitType": {
+        "enum": [
+          0,
+          1,
+          2
+        ],
+        "type": "integer",
+        "format": "int32"
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "Institution"
+    },
+    {
+      "name": "Student"
+    },
+    {
+      "name": "University"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+﻿
+Hi..
+
+I am Mohammed Ali,
+one of the contributors to the development of this project in collaboration with Maysam Al-Qreinawe during the requirements analysis and system design phase.
+I was responsible for developing the Application Programming Interface (API) using ASP.NET Core Web API,
+where I implemented the core system functionalities, integrated the database, and developed the services and business logic required to provide a secure and efficient backend for the application.
+
+In addition,
+I collaborated with Maysam Al-Qreinawe in developing the user registration module within the project's Razor Pages application.
+
+I also took responsibility for supervising and implementing the login workflow, 
+
+strengthening the security of the registration process, and enhancing user authentication through OTP (One-Time Password) verification to ensure a secure and reliable user experience.
+
+
+
+Training Management System is a comprehensive web-based platform designed to facilitate and streamline the training process between universities, students, and training institutions.
+
+The system aims to provide an efficient environment for managing training opportunities, student applications, academic departments, specialties, and institutional partnerships through a centralized and secure platform.
+
+The project is built using ASP.NET Core Web API and follows modern software development practices,including layered architecture, dependency injection, Entity Framework Core, and ASP.NET Identity for authentication and authorization.
+
+The system enables different user roles to interact with the platform according to their responsibilities while maintaining data integrity and security.
+
+Universities can manage departments, specialties, and students, while training institutions can publish and manage training opportunities.
+
+Students are able to maintain their profiles, submit applications for available opportunities, upload supporting documents, and track their training progress.
+
+The platform also supports role-based access control, ensuring that each user can only access resources relevant to their assigned permissions.
+
+The system was developed with scalability and maintainability in mind, utilizing Data Transfer Objects (DTOs), service layers, asynchronous programming, and relational database management through SQL Server.
+
+The architecture allows future enhancements such as mobile application integration, notification services, reporting modules, and advanced analytics.
+
+This project serves as a practical implementation of modern backend development concepts and demonstrates the use of enterprise-level design patterns to build a robust, secure, and maintainable training management solution.
